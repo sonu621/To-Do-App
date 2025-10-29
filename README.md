@@ -26,9 +26,11 @@ This app allows users to add, check off, and delete tasks. Tasks are stored in *
 
 ## 📂 Project Structure
 
+To-Do-App/
 │
-├── index.html # Main HTML file
-├── style.css # App styles
-├── script.js # Core JavaScript logic
-└── README.md # Project documentation
+├── index.html      # Main HTML file
+├── style.css       # App styles
+├── script.js       # Core JavaScript logic
+└── README.md       # Project documentation
+
 
