@@ -5,20 +5,6 @@ This app allows users to add, check off, and delete tasks. Tasks are stored in *
 
 ---
 
-## 🚀 Demo
-
-👉 [Live Demo](#)  
-*(You can add your GitHub Pages link here after deployment — for example: `https://yourusername.github.io/todo-list/`)*
-
----
-
-## 🖼️ Preview
-
-![App Screenshot](screenshot.png)
-*(Optional — add a screenshot of your app in the repository root as `screenshot.png`)*
-
----
-
 ## ✨ Features
 
 - 🟢 Add new tasks easily  
@@ -39,4 +25,10 @@ This app allows users to add, check off, and delete tasks. Tasks are stored in *
 ---
 
 ## 📂 Project Structure
+
+│
+├── index.html # Main HTML file
+├── style.css # App styles
+├── script.js # Core JavaScript logic
+└── README.md # Project documentation
 
